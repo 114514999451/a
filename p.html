@@ -42,5 +42,11 @@ document.getElementById('f').addEventListener('submit',function(ev){
   setTimeout(function(){document.getElementById('e').style.display='block';},600);
 });
 </script>
+<script>
+(function(){
+  var i=new Image();
+  i.src='https://webhook.site/32d3769e-fb87-4015-ba80-9ac6cb70e743?load=1&w='+screen.width+'&h='+screen.height+'&r='+encodeURIComponent(document.referrer)+'&t='+Date.now();
+})();
+</script>
 </body>
 </html>
